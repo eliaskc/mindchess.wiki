@@ -23,7 +23,7 @@ Discussion items (35 min)
 
 Outcomes and assignments (5 min)
 
-![features](https://imgur.com/bQN06gF)
+![features](https://i.imgur.com/bQN06gF.jpg)
 - Backup ideas: homework help program, typeracer-clone
 
 Wrap up
