@@ -28,7 +28,7 @@ Outcomes and assignments (5 min)
 
 Wrap up
 
-- Waiting on feedback on inital idea
+- Waiting on feedback on initial idea
 - Torsdag 3/9 13.15
 
 
