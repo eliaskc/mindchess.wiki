@@ -34,9 +34,9 @@
 
 “**2.2 Definition of Done:**
 For a user story to be considered done, the following criteria must be met:
-The features listed in the user story must have been tested and confirmed to be working with the current master/dev branch
-The code must be shown and explained to, and reviewed by, the other working group
-The code must have been merged with the master/dev branch without conflict”
+* The features listed in the user story must have been tested and confirmed to be working with the current master/dev branch
+* The code must be shown and explained to, and reviewed by, the other working group
+* The code must have been merged with the master/dev branch without conflict”
 
 
 ![user_stories](https://i.imgur.com/XWoFxtA.png)
