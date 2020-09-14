@@ -41,11 +41,11 @@
 Assignments:
 
 - Create tests for current progress
-- Update RAD
 - Create tasks for next sprint's User Stories
 
+- Refactor movement and input-checking methods
+- Rework drawing and location of images so that they are not in the model
 - Work on User Stories
-- Refactor movemen and input-checking methods
 
 
 **Wrap up**
