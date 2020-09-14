@@ -45,6 +45,7 @@ Assignments:
 - Create tasks for next sprint's User Stories
 
 - Work on User Stories
+- Refactor movemen and input-checking methods
 
 
 **Wrap up**
