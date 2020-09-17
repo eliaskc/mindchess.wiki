@@ -24,16 +24,21 @@
 
 **Discussion items (35 min)**
 
-- 
+- Singleton pattern for chess class
+  - Tried removing singelton pattern but encountered dependency issues
+  - For the time being singleton stays
+- Lambda in checkSquare
 
 **Outcomes and assignments (5 min)**
 
-- 
+- First draft of RAD
+- Began reworking UML
+- Refactored handleClick
 
 Assignments:
 
-- 
-
+- Rethink singleton pattern
+- Continue with user stories
 
 **Wrap up**
 
