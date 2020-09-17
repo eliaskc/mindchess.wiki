@@ -9,6 +9,8 @@ Participants: Arvid Holmqvist, Elias Carlson, Elias Hallberg and Erik Wessman.
 
 Objectives (5 min)
 Begin work on RAD.
+Discuss singleton pattern for chess
+Work on UML
 
 Reports (15 min) from previous meeting
 
