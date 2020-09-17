@@ -1,25 +1,41 @@
-Meeting Agenda
-Group: EAEE
+## **Meeting Agenda**
 
-Date: 14/09 - 2020
+**Group:** EAEE
 
-Chair: Elias Carlson
+**Date:** 17/09 - 2020
 
-Participants: Arvid Holmqvist, Elias Carlson, Elias Hallberg and Erik Wessman.
+**Chair:** Elias Carlson
 
-Objectives (5 min)
-Begin work on RAD.
-Discuss singleton pattern for chess
-Work on UML
+**Participants:** Arvid Holmqvist, Elias Carlson, Elias Hallberg and Erik Wessman.
 
-Reports (15 min) from previous meeting
+**Objectives (5 min)**
 
+- Begin work on RAD
+- Continue working on UML
+- Discuss singleton pattern for Chess class
 
-Discussion items (35 min)
+**Reports (15 min) from previous meeting**
 
+- Created tests for movement
+- Refactored movement and input checking
+- Created tasks and user stories for next sprint
 
-Outcomes and assignments (5 min)
+**Discussion items (35 min)**
+
+- 
+
+**Outcomes and assignments (5 min)**
+
+- 
 
 Assignments:
 
+- 
+
+
+**Wrap up**
+
 Next meeting: Tuesday 22/9 10.00
+
+
+
