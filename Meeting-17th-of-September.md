@@ -12,8 +12,8 @@
 
 - Begin work on RAD
 - Continue working on UML
- - Dependencies from Controllers to Model
- - Rework unique piece classes to Enums
+  - Dependencies from Controllers to Model
+  - Rework unique piece classes to Enums
 - Discuss singleton pattern for Chess class
 
 **Reports (15 min) from previous meeting**
