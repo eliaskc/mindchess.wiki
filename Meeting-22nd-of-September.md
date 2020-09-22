@@ -10,7 +10,7 @@
 
 **Objectives (5 min)**
 
-- Discuss pull requests and unique branches for each feature
+- Discuss pull requests and branches
 - Begin planning work on SDD
 - Discuss how to refactor code
 - Discuss controller problems and square-piece relationship
@@ -35,6 +35,7 @@
 - Square-Piece relationship
   - Should Piece have a Square or vice versa?
   - Should Square have "occupied variable"?
+- Begin work on SDD next week
 
 **Outcomes and assignments (5 min)**
 
@@ -42,10 +43,12 @@
 
 Assignments:
 
+- Continue working on user stories
+  - Break down into smaller tasks
 
 **Wrap up**
 
-Next meeting: Tuesday 22/9 10.00
+Next meeting: Friday 25/9 13.15
 
 
 
