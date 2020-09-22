@@ -10,18 +10,31 @@
 
 **Objectives (5 min)**
 
-- Discuss pull requests
+- Discuss pull requests and unique branches for each feature
 - Begin planning work on SDD
 - Discuss how to refactor code
 - Discuss controller problems and square-piece relationship
 
 **Reports (15 min) from previous meeting**
 
-
+- Singleton chess, will continue to use singleton pattern
+- Refactored code, added JavaDoc to some methods
+- Implemented tests and Travis CI
 
 **Discussion items (35 min)**
 
-
+- Pull requests and branches
+  - Decided that we will use pull requests in the future and use unique branches for features
+- Controllers
+  - Can controllers be dependent on one another (chessController dependent on menuController?)
+  - Should menuController and chessController have mutual dependencies?
+- Refactoring
+  - Should chessController start a new game of chess when it is initiated or reset current instance?
+  - ChessFacade to interface, add "Game" class
+  - Board class is too big
+- Square-Piece relationship
+  - Should Piece have a Square or vice versa?
+  - Should Square have "occupied variable"?
 
 **Outcomes and assignments (5 min)**
 
