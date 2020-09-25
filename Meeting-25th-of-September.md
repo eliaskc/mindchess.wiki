@@ -10,7 +10,7 @@
 
 **Objectives (5 min)**
 
-- (Update UML)
+- Update UML
 - Discuss what to do next
 
 **Reports (15 min) from previous meeting**
@@ -25,20 +25,19 @@
 
 **Discussion items (35 min)**
 
-- 
+- Updated UML to match current code
+- Discussed what to do next
 
 **Outcomes and assignments (5 min)**
 
-- 
+- Decided to implement Game class before starting work on the next User Stories
 
 Assignments:
 
-- Continue working on user stories
-  - Break down into smaller tasks
+- Implement Game class
+- Continue with User Stories
+  - Alternating turns up next
 
 **Wrap up**
 
-Next meeting: Friday 25/9 13.15
-
-
-
+Next meeting: Tuesday 29/9 10.00
