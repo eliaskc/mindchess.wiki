@@ -28,13 +28,15 @@
 
 **Outcomes and assignments (5 min)**
 
-- Work on the next User Stories
-- Update UML, RAD and SDD during work
+- Timermethods in game instead of controller
+- Move "click/move" methods from board to game
+- Started on SDD
 
 Assignments:
 
-- 
+- Work on the next User Stories
+- Update UML, RAD and SDD during work
 
 **Wrap up**
 
-Next meeting: Tuesday 2/10 13.15
+Next meeting: Friday 2/10 13.15
