@@ -15,17 +15,21 @@
 
 **Reports (15 min) from previous meeting**
 
-- Game class has been implemented.
+- Game class has been implemented
 - General refactoring
+- Started with alternating turns
 
 **Discussion items (35 min)**
 
-- timermethods in game instead of controller.
-- 
+- Timermethods in game instead of controller
+- Move "click/move" methods from board to game
+- New UserStory and tasks
+- Basic SDD
 
 **Outcomes and assignments (5 min)**
 
-- Decided to implement Game class before starting work on the next User Stories
+- Work on the next User Stories
+- Update UML, RAD and SDD during work
 
 Assignments:
 
