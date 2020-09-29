@@ -11,14 +11,16 @@
 **Objectives (5 min)**
 
 - Write a basic SDD
-- 
+- Plan sprint
 
 **Reports (15 min) from previous meeting**
 
-- 
+- Game class has been implemented.
+- General refactoring
 
 **Discussion items (35 min)**
 
+- timermethods in game instead of controller.
 - 
 
 **Outcomes and assignments (5 min)**
