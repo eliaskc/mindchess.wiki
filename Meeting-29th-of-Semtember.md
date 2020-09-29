@@ -10,6 +10,7 @@
 
 **Objectives (5 min)**
 
+- Write a basic SDD
 - 
 
 **Reports (15 min) from previous meeting**
