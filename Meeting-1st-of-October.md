@@ -27,6 +27,8 @@
 **Outcomes and assignments (5 min)**
 
 - First draft of SDD and RAD complete (subject to minor refinement)
+- Updated the Design model UML, Domain model and Package diagram
+- Created a diagram of the system architecture (domain model with other packages added)
 
 Assignments:
 
