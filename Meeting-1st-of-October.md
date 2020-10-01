@@ -26,11 +26,12 @@
 
 **Outcomes and assignments (5 min)**
 
-- 
+- First draft of SDD and RAD complete (subject to minor refinement)
 
 Assignments:
 
 - Work on the next User Stories
+- Hand in .zip file with current code, SDD & RAD before the deadline 2/10 17.00
 
 **Wrap up**
 
