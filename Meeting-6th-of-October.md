@@ -23,6 +23,9 @@
   - What happens to the GUI when a player wins?
   - How should captured pieces be displayed?
   - Pawn promotion
+- Win conditions
+  - Checkmate
+  - Forfeit/offer draw
 
 **Outcomes and assignments (5 min)**
 
@@ -31,8 +34,8 @@
 - Pawn promotion
   - Pawns are only going to change PieceType, a new piece is not going to be created
   - Popup lightbox for choosing a piece to promote pawn to
-- Win condition
-  - 
+- Win condition for player when the opponents king is taken
+- Forfeit/offer draw buttons
 
 Assignments:
 
