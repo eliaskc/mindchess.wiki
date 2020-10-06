@@ -25,11 +25,12 @@
   - Pawn promotion
 - Win conditions
   - Checkmate
+  - Tie
   - Forfeit/offer draw
 
 **Outcomes and assignments (5 min)**
 
-- Use Lightbox for winning/losing game
+- Use Lightbox to display winning/losing a game
 - Use a FlowPane to the side of the board for captured pieces
 - Pawn promotion
   - Pawns are only going to change PieceType, a new piece is not going to be created
@@ -39,7 +40,7 @@
 
 Assignments:
 
-- 
+- Work on user stories
 
 **Wrap up**
 
