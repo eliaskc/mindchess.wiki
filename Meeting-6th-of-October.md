@@ -22,10 +22,17 @@
   - Eventually change the color of the squares
   - What happens to the GUI when a player wins?
   - How should captured pieces be displayed?
+  - Pawn promotion
 
 **Outcomes and assignments (5 min)**
 
-- 
+- Use Lightbox for winning/losing game
+- Use a FlowPane to the side of the board for captured pieces
+- Pawn promotion
+  - Pawns are only going to change PieceType, a new piece is not going to be created
+  - Popup lightbox for choosing a piece to promote pawn to
+- Win condition
+  - 
 
 Assignments:
 
