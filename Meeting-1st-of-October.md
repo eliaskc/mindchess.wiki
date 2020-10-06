@@ -2,7 +2,7 @@
 
 **Group:** EAEE
 
-**Date:** 25/09 - 2020
+**Date:** 1/10 - 2020
 
 **Chair:** Erik Wessman
 
