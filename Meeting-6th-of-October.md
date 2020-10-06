@@ -14,11 +14,14 @@
 
 **Reports (15 min) from previous meeting**
 
-- 
+- Added Castling, En Passant and a background video behind the chess board
 
 **Discussion items (35 min)**
 
--
+- GUI changes
+  - Eventually change the color of the squares
+  - What happens to the GUI when a player wins?
+  - How should captured pieces be displayed?
 
 **Outcomes and assignments (5 min)**
 
