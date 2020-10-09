@@ -9,12 +9,13 @@
 **Participants:** Arvid Holmqvist, Elias Carlson, Elias Hallberg and Erik Wessman.
 
 **Objectives (5 min)**
-
 - Create tasks for User Stories
 - Divide user stories/tasks between sub-groups 
 
 **Reports (15 min) from previous meeting**
 
+- Added dead pieces on the side of the board
+- GUI fine-tuning (pliancy etc)
 - Refactoring of model observer
 
 **Discussion items (35 min)**
