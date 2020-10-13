@@ -45,15 +45,19 @@
     - Add Interfaces for (most) classes. Player, Ply, Game, Piece etc...
       - (also add factory)
     - Possibly decompose ChessController (& MenuController)
+  - Update RAD, SDD & UML
 
 **Outcomes and assignments (5 min)**
 
-- 
+-  State pattern not yet decided fully but will probably use
+-  The change made to Observer pattern will stay
+-  Created roadmap for the last few weeks
 
 Assignments:
 
-- 
+-  EC, EW: Begin AI/more win conditions implementation
+-  EH, AH: Begin refactoring
 
 **Wrap up**
 
-Next meeting: Tuesday 13/10 13.15
+Next meeting: Friday 16/10 13.15
