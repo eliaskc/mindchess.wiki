@@ -9,8 +9,9 @@
 **Participants:** Arvid Holmqvist, Elias Carlson, Elias Hallberg and Erik Wessman.
 
 **Objectives (5 min)**
-- Discuss next features
 - Discuss State pattern
+- Discuss observer structure
+- Discuss next features
 
 **Reports (15 min) from previous meeting**
 
@@ -22,6 +23,28 @@
 
 **Discussion items (35 min)**
 
+- State pattern
+  - Gets rid of Game constantly checking on itself to see what should be done. For example checking if a piece is marked etc
+  - Still issues:
+    - Issues with switchPlayer (has to be public for State to work)
+    - pawnPromotion more hardcoded with State than without
+    - Dependency issues. For example Game has state instances and the states have instances of Game (IGameContext)
+
+- Observer structure
+  - Added extra observer for ChessFacade to observe when a game has ended
+  - Discussed and everyone agreed with the change
+
+- Next features/roadmap
+  - Advanced Win Conditions
+  - Implement AI (probably with external library)
+  - Refactoring:
+    - Look over dependencies (cascading especially)
+      - Could use tools to check
+    - Organize/rearrange code
+    - Look over/add JavaDoc
+    - Add Interfaces for (most) classes. Player, Ply, Game, Piece etc...
+      - (also add factory)
+    - Possibly decompose ChessController (& MenuController)
 
 **Outcomes and assignments (5 min)**
 
