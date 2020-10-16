@@ -2,7 +2,7 @@
 
 **Group:** EAEE
 
-**Date:** 13/10 - 2020
+**Date:** 16/10 - 2020
 
 **Chair:** Arvid Holmqvist
 
@@ -20,14 +20,18 @@
 
 **Discussion items (35 min)**
 - Refactor for good programming practices
-- Show chescks in a better way
+- Show checks in a better way
+- Refactor switch player
+- Checked Jdepend 
+- Merge branches
 
 **Outcomes and assignments (5 min)**
+- Refactor more code
+- Implement AI
 
 Assignments:
-
--  EC, EW: 
--  EH, AH: 
+-  EC, EW: AI
+-  EH, AH: Refactor
 
 **Wrap up**
 
