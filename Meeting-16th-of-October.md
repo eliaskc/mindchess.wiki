@@ -16,9 +16,11 @@
 **Reports (15 min) from previous meeting**
 - Implemented state pattern
 - Fixed problems
-
+- cant move king into check
 
 **Discussion items (35 min)**
+- Refactor for good programming practices
+- Show chescks in a better way
 
 **Outcomes and assignments (5 min)**
 
