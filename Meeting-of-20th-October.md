@@ -26,12 +26,21 @@
   - Create view class that is in charge of animations etc.
   - Review UML diagram arrows/dependencies
   - Be more descriptive in ChessTimer JavaDoc
+- Created Powerpoint-presentation
 
 **Outcomes and assignments (5 min)**
 
+- New things to do from the peer review
+- Have first draft of presentation slides
 
 Assignments:
 
+EC, EW: 
+- Finish MoveDelegate refactor & implement AI player
+  - Reimplement En Passant, Castling and king in check checks
+AH, EH: 
+- Break out animation handling to seperate class
+- Refactoring
 
 **Wrap up**
 
