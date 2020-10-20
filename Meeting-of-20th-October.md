@@ -11,6 +11,7 @@
 **Objectives (5 min)**
 - Read and discuss peer review
 - Plan the next sprint
+- Create PowerPoint presentation
 
 **Reports (15 min) from previous meeting**
 - Refactored piece movement logic
